@@ -1,0 +1,1 @@
+This notebook reproduces the pipeline from the paper on the Wisconsin Diagnostic Breast Cancer (WDBC) dataset with very detailed EDA, 70/30 split, StandardScaler, and six algorithms (GRU-SVM, Linear Regression, MLP, 1-NN L1/L2, Softmax Regression, Linear SVM).
